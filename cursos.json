@@ -1,0 +1,298 @@
+[
+  {
+    "id": "administracion",
+    "nombre": "Administración para los Negocios",
+    "ciclo": 1,
+    "prerrequisitos": []
+  },
+  {
+    "id": "desarrollo_humano",
+    "nombre": "Desarrollo Humano",
+    "ciclo": 1,
+    "prerrequisitos": []
+  },
+  {
+    "id": "english1",
+    "nombre": "English I",
+    "ciclo": 1,
+    "prerrequisitos": []
+  },
+  {
+    "id": "lenguaje1",
+    "nombre": "Lenguaje I",
+    "ciclo": 1,
+    "prerrequisitos": []
+  },
+  {
+    "id": "matematica",
+    "nombre": "Matemática",
+    "ciclo": 1,
+    "prerrequisitos": []
+  },
+
+  {
+    "id": "economia_general",
+    "nombre": "Economía General",
+    "ciclo": 2,
+    "prerrequisitos": []
+  },
+  {
+    "id": "english2",
+    "nombre": "English II",
+    "ciclo": 2,
+    "prerrequisitos": ["english1"]
+  },
+  {
+    "id": "international_business",
+    "nombre": "International Business",
+    "ciclo": 2,
+    "prerrequisitos": []
+  },
+  {
+    "id": "lenguaje2",
+    "nombre": "Lenguaje II",
+    "ciclo": 2,
+    "prerrequisitos": ["lenguaje1"]
+  },
+  {
+    "id": "marketing",
+    "nombre": "Marketing",
+    "ciclo": 2,
+    "prerrequisitos": ["administracion"]
+  },
+
+  {
+    "id": "english3",
+    "nombre": "English III",
+    "ciclo": 3,
+    "prerrequisitos": ["english2"]
+  },
+  {
+    "id": "estadistica1",
+    "nombre": "Estadística I",
+    "ciclo": 3,
+    "prerrequisitos": ["matematica"]
+  },
+  {
+    "id": "trade1",
+    "nombre": "International Trade I: Imports and Exports",
+    "ciclo": 3,
+    "prerrequisitos": ["international_business"]
+  },
+  {
+    "id": "microeconomia",
+    "nombre": "Microeconomía",
+    "ciclo": 3,
+    "prerrequisitos": ["economia_general"]
+  },
+  {
+    "id": "realidad_globalizacion",
+    "nombre": "Realidad Nacional y Globalización",
+    "ciclo": 3,
+    "prerrequisitos": []
+  },
+    {
+    "id": "comportamiento_consumidor",
+    "nombre": "Análisis del Comportamiento del Consumidor",
+    "ciclo": 4,
+    "prerrequisitos": ["marketing"]
+  },
+  {
+    "id": "contabilidad_general",
+    "nombre": "Contabilidad General",
+    "ciclo": 4,
+    "prerrequisitos": ["matematica"]
+  },
+  {
+    "id": "english4",
+    "nombre": "English IV",
+    "ciclo": 4,
+    "prerrequisitos": ["english3"]
+  },
+  {
+    "id": "estadistica2",
+    "nombre": "Estadística II",
+    "ciclo": 4,
+    "prerrequisitos": ["estadistica1"]
+  },
+  {
+    "id": "trade2",
+    "nombre": "International Trade II: Logistics",
+    "ciclo": 4,
+    "prerrequisitos": ["trade1"]
+  },
+  {
+    "id": "metodologia",
+    "nombre": "Metodología de la Investigación",
+    "ciclo": 4,
+    "prerrequisitos": ["estadistica1"]
+  },
+
+  {
+    "id": "contabilidad_costos",
+    "nombre": "Contabilidad de Costos",
+    "ciclo": 5,
+    "prerrequisitos": ["contabilidad_general"]
+  },
+  {
+    "id": "english5",
+    "nombre": "English V",
+    "ciclo": 5,
+    "prerrequisitos": ["english4"]
+  },
+  {
+    "id": "informatica_negocios",
+    "nombre": "Informática para los Negocios",
+    "ciclo": 5,
+    "prerrequisitos": ["matematica"]
+  },
+  {
+    "id": "matematica_financiera",
+    "nombre": "Matemática para las Finanzas",
+    "ciclo": 5,
+    "prerrequisitos": ["matematica"]
+  },
+  {
+    "id": "etica",
+    "nombre": "Ética y Ciudadanía",
+    "ciclo": 5,
+    "prerrequisitos": ["realidad_globalizacion"]
+  },
+
+  {
+    "id": "english6",
+    "nombre": "English VI",
+    "ciclo": 6,
+    "prerrequisitos": ["english5"]
+  },
+  {
+    "id": "finanzas",
+    "nombre": "Finanzas Empresariales",
+    "ciclo": 6,
+    "prerrequisitos": ["matematica_financiera"]
+  },
+  {
+    "id": "gestion_empresas",
+    "nombre": "Gestión de Empresas",
+    "ciclo": 6,
+    "prerrequisitos": ["administracion"]
+  },
+  {
+    "id": "international_operations",
+    "nombre": "International Operations",
+    "ciclo": 6,
+    "prerrequisitos": ["trade2"]
+  },
+  {
+    "id": "investigacion_mercado",
+    "nombre": "Investigación y Análisis de Mercado",
+    "ciclo": 6,
+    "prerrequisitos": ["comportamiento_consumidor"]
+  },
+   {
+    "id": "international_finance",
+    "nombre": "International Finance",
+    "ciclo": 7,
+    "prerrequisitos": ["finanzas"]
+  },
+  {
+    "id": "international_human_resources",
+    "nombre": "International Human Resources",
+    "ciclo": 7,
+    "prerrequisitos": ["gestion_empresas"]
+  },
+  {
+    "id": "investigacion_mercados_internacionales",
+    "nombre": "Investigación de Mercados Internacionales",
+    "ciclo": 7,
+    "prerrequisitos": [
+      "estadistica2",
+      "investigacion_mercado"
+    ]
+  },
+  {
+    "id": "macroeconomia",
+    "nombre": "Macroeconomía y Negocios",
+    "ciclo": 7,
+    "prerrequisitos": ["microeconomia"]
+  },
+  {
+    "id": "marketing_global",
+    "nombre": "Marketing Global",
+    "ciclo": 7,
+    "prerrequisitos": ["marketing"]
+  },
+
+  {
+    "id": "aduanas",
+    "nombre": "Aduanas",
+    "ciclo": 8,
+    "prerrequisitos": ["trade2"]
+  },
+  {
+    "id": "bases_legales",
+    "nombre": "Bases Legales",
+    "ciclo": 8,
+    "prerrequisitos": []
+  },
+  {
+    "id": "evaluacion_proyectos",
+    "nombre": "Evaluación de Proyectos",
+    "ciclo": 8,
+    "prerrequisitos": [
+      "contabilidad_costos",
+      "investigacion_mercado",
+      "finanzas"
+    ]
+  },
+  {
+    "id": "promocion_exportaciones",
+    "nombre": "Promoción y Gestión de Exportaciones",
+    "ciclo": 8,
+    "prerrequisitos": [
+      "investigacion_mercados_internacionales"
+    ]
+  },
+
+  {
+    "id": "derecho_internacional",
+    "nombre": "Derecho Internacional",
+    "ciclo": 9,
+    "prerrequisitos": ["bases_legales"]
+  },
+  {
+    "id": "negociacion_liderazgo",
+    "nombre": "Negociación y Liderazgo Comercial",
+    "ciclo": 9,
+    "prerrequisitos": []
+  },
+  {
+    "id": "valoracion_aduanera",
+    "nombre": "Valoración Aduanera",
+    "ciclo": 9,
+    "prerrequisitos": ["aduanas"]
+  },
+
+  {
+    "id": "global_business_strategy",
+    "nombre": "Global Business Strategy",
+    "ciclo": 10,
+    "prerrequisitos": [
+      "contabilidad_costos",
+      "negociacion_liderazgo",
+      "etica"
+    ]
+  },
+  {
+    "id": "proyecto_integrador",
+    "nombre": "Proyecto Integrador",
+    "ciclo": 10,
+    "prerrequisitos": ["evaluacion_proyectos"]
+  },
+  {
+    "id": "seminario_investigacion",
+    "nombre": "Seminario de Trabajo de Investigación",
+    "ciclo": 10,
+    "prerrequisitos": []
+  }
+]
